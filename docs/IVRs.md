@@ -2,7 +2,7 @@
 # Traditional IVRs: Is It Time to Switch Yet?
 ---
 
-[Technical Support Cisco Phone Image](../static/img/Tele.jpg)
+![Technical Support Cisco Phone Image](../static/img/Tele.jpg)
 
 
 Starting from the 1970s, for more than **five decades** Traditional IVRs have been used to help customers, conduct surveys, and reduce support tickets. But now with agentic AI technology at our doorstep, companies are asking a simple question, is it time to switch (or adopt) the new Conversational IVRs in the market? If you are an Indie Hacker or come from a mid-tier enterprise or startup scroll down.
