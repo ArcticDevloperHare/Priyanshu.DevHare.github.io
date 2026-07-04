@@ -44,6 +44,9 @@ Explaining technologies from basics, writing Top of the Funnel to Bottom of the 
  - Documents the JavaScript fetch API on REST architecture and principles.
  - Useful for correlating between JavaScript and REST.
 
+ ### [Traditional IVRs: Is It Time to Switch Yet?](/docs/IVRs)
+   - An article explaining and comparing the conversational and traditional IVRs from a macro perspective
+
 
 
 
