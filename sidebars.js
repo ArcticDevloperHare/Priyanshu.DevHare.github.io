@@ -8,6 +8,7 @@ const sidebars = {
         'Fetch-js',
         'PortableGit',
         'gif_to_webp',
+        'IVRs',
       ],
     },
   ],
