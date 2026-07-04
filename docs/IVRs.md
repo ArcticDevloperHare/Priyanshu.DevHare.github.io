@@ -82,7 +82,7 @@ Language Layer (NLU/NLP) is the brain behind the modern Conversational IVRs. The
 - **Language Detection**: Recognizes the language being spoken
 - **Dialogue Management**: Tracks the state of the conversation
 
-#### How are LLMs and NLU/NLP different? 
+#### **How are LLMs and NLU/NLP different?** 
 ---
 
 NLU/NLP models are essentially dumber, cheaper, and faster versions of LLMs that operate within a narrow context.
@@ -95,7 +95,6 @@ The rule of thumb: smaller models are dumber but faster; larger models are smart
 
 In practice, the smartest IVRs use both: NLU/NLP for the heavy lifting (fast and cheap), and LLMs only when the conversation demands genuine intelligence.
 
----
 
 ### 4. Logic & Orchestration Layer
 ---
@@ -130,7 +129,8 @@ Now let's understand the levels of automation IVRs are **capable of** providing 
 | **3. Integrated Workflow Automation** | NLU/NLP + API integrations | **Completes entire tasks** by accessing backend systems (CRM, billing, etc.). | Checking account balances, processing payments, initiating returns, updating records. | Escalation is often a **design choice** (e.g., high-value transactions may require human authorization) rather than a failure. |
 | **4. Intelligent Augmentation** | Generative AI, sentiment analysis | Provides real-time assistance to the human workers and analyzes customer sentiment. | Auto-generating call summaries, suggesting responses to workers, routing based on sentiment analysis. | High-touch, complex, or empathetic situations are handled by humans, supported by AI. |
 
-### Basic Automation: Classic IVRs
+---
+### A. Basic Automation: The Classic IVRs
 ---
 
 Here the **Basic Automation is just your traditional IVR.**
@@ -154,7 +154,7 @@ So, how many layers of technology does it use ? It uses only **2.5 layers** of a
 
 ---
 
-### Intent-Based Automation
+### B. Intent-Based Automation
 ---
 
 - Intent-Based Automation is just a "smart router" that understands human Language and sentiment. It helps customers avoid technical jargon by mapping a layman's speech into an intent (e.g., "Cancel Order") and extracts key entities (order numbers, dates, names).
@@ -162,7 +162,7 @@ So, how many layers of technology does it use ? It uses only **2.5 layers** of a
 
 - Intent based automation uses only the top four technological layers. It lacks the backend integration and context memory needed to handle more complex tasks.
 
-> It has **Telephony Layer** for calls. **Speech-to-Text** for converting spoken words into text and vice versa. **Natural Language Understanding (NLU)** to detect the caller's intent. While **Business Logic & Routing** routes to departments or triggers simple actions based on the detected intent.
+- It uses **Telephony Layer** for calls. **Speech-to-Text** for converting spoken words into text and vice versa. **Natural Language Understanding (NLU)** to detect the caller's intent. While **Business Logic & Routing** routes to departments or triggers simple actions based on the detected intent.
 
 If you are an indie startup or a small business this is your sweet spot. You can sound like a billion-dollar company with an affordable ($50–$500/month) subscription.
 If you lack developers for designing logic and orchestration, use no-code tools like **Voiceflow, Botpress, or Zendesk AI Agent**. They have no code drag-and-drop conversation design.
@@ -172,7 +172,7 @@ If you lack developers for designing logic and orchestration, use no-code tools 
 - Cannot perform complex transactions without developer integration.
 - No memory of previous conversation turns.
 - Cannot handle topic switching or mid-call changes.
----
+
 
 #### **Examples**
 ---
@@ -201,7 +201,7 @@ If you lack developers for designing logic and orchestration, use no-code tools 
 
 ---
 
-### Integrated Workflow Automation
+### C. Integrated Workflow Automation
 
 ---
 
@@ -261,10 +261,9 @@ This layer is best for mid-tier enterprises with complex customer interactions, 
 > Level 3 platforms offer **both cloud and on-premise options** for enterprises with compliance needs. Pricing shifts from purely consumption-based to **hybrid models** (monthly subscriptions + usage fees). Expect to pay **$200–$2,000/month** for a production-grade deployment.
 
 ---
-
 ---
 
-### Augmentation/Intelligent Agent
+### D. Augmentation/Intelligent Agent
 ---
 
 The "co-pilot" for human agents. This automation layer empowers live agents with real-time insights, predictive suggestions, and automated actions.
@@ -306,7 +305,6 @@ Best for large enterprises with high call volumes (5,000+ per day), complex cust
 | **Predictive Intent Detection** | Before the caller finishes speaking, the system **predicts their intent** and pre-populates the agent's screen with the customer's history, account details, and suggested next steps. |
 | **Next-Best-Action Suggestions** | The system analyzes the conversation in real-time and **recommends upsell opportunities** (e.g., "Since they're upgrading their plan, suggest the premium add-on")—boosting revenue per call. |
 
----
 ---
 
 #### **Platforms & Pricing**
