@@ -259,8 +259,8 @@ This layer is best for mid-tier enterprises with complex customer interactions, 
 | **Aircall (Conversational)** | Cloud only | ~$50–$100/seat/month | Mid-size teams wanting a unified phone + AI solution |
 
 > Level 3 platforms offer **both cloud and on-premise options** for enterprises with compliance needs. Pricing shifts from purely consumption-based to **hybrid models** (monthly subscriptions + usage fees). Expect to pay **$200–$2,000/month** for a production-grade deployment.
-
 ---
+
 ---
 
 ### D. Augmentation/Intelligent Agent
@@ -318,6 +318,7 @@ Best for large enterprises with high call volumes (5,000+ per day), complex cust
 | **Gong (with AI)** | Cloud only | ~$100–$300/seat/month | Sales teams focused on deal intelligence and coaching |
 
 >  Level 4 platforms are **expensive and agent-centric**— you pay per agent, not per call. The ROI comes from **reduced handle time, improved CSAT, and better agent retention**.
+---
 
 ---
 
