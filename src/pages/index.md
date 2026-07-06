@@ -26,13 +26,17 @@ Explaining technologies from basics, writing Top of the Funnel to Bottom of the 
 
 ### [Installing Thumbdrive Git](/docs/PortableGit)
 
- - A detailed, with screenshots, guide on how to install and use Portable Git without Administrator Access.
+ - A detailed, guide on how to install and use Portable Git without Administrator Access on Windows OS.
  - Useful for beginners without administrator access in workplaces or schools.
 
+ ### [Traditional IVRs: Is It Time to Switch Yet?](/docs/IVRs)
+   - An article explaining the Interactive-Voice Response technology and how new AI products are affecting the customer services industries.
+   - Macro-level **comparison** and **explanation** of Traditional versus AI powered Conversational IVRs from a technological and cost perspective.
+   
 ### [`this` and Execution Context in JavaScript.](/docs/JS)
 
- - An In-Depth explanation on how this refers to object of current execution and not to execution context itself in JavaScript. And what that really means.
- - Explains `window` `global` `this` Heap and Stack from fundamentals.
+ - A basic grassroots explanation of `window` `global` `this`, Heap and Stack and their differences in JavaScript.
+ - An In-Depth technical guide on how `this` refers to object of current execution and not to execution context itself in JavaScript. And what that actually means.
 
 ### [GIF-to-WebP API Documentaion](/docs/gif_to_webp)
 
@@ -44,8 +48,7 @@ Explaining technologies from basics, writing Top of the Funnel to Bottom of the 
  - Documents the JavaScript fetch API on REST architecture and principles.
  - Useful for correlating between JavaScript and REST.
 
- ### [Traditional IVRs: Is It Time to Switch Yet?](/docs/IVRs)
-   - An article explaining and comparing the conversational and traditional IVRs from a macro perspective
+
 
 
 
