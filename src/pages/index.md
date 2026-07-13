@@ -2,7 +2,7 @@
 
 **Technical Writer | API Documentation | Software Documentation | SaaS Onboarding | Tech Blogs**
 
-Welcome ! This is my personal profile site hosted in Github Pages via Docusaurus.
+Welcome! This is my personal profile site hosted in Github Pages via Docusaurus.
 
 I am a software documentation writer, I specialize in helping developers with API Docs,  Writing onboarding guides for New and Old Software.
 Explaining technologies from basics, writing Top of the Funnel to Bottom of the Funnel Tech Blogs.
@@ -38,12 +38,12 @@ Explaining technologies from basics, writing Top of the Funnel to Bottom of the 
  - A basic grassroots explanation of `window` `global` `this`, Heap and Stack and their differences in JavaScript.
  - An In-Depth technical guide on how `this` refers to object of current execution and not to execution context itself in JavaScript. And what that actually means.
 
-### [GIF-to-WebP API Documentaion](/docs/gif_to_webp)
+### [GIF-to-WebP API Documentation](/docs/gif_to_webp)
 
  - A fictional API with 6 endpoints for converting and uploading GIF files.
  - Has extensive error code documentaion.
 
-### [`fetch` API Documentaion](/docs/Fetch-js)
+### [`fetch` API Documentation](/docs/Fetch-js)
 
  - Documents the JavaScript fetch API on REST architecture and principles.
  - Useful for correlating between JavaScript and REST.
