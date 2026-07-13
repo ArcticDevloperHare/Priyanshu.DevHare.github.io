@@ -198,7 +198,7 @@ export default {
     },
     footer: {
       style: 'dark',
-      copyright: `Copyright © ${new Date().getFullYear()} ArcticDevloperHare. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} ArcticDeveloperHare. Built with Docusaurus.`,
     },
   },
 };
