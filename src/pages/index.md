@@ -1,10 +1,10 @@
 # Priyanshu Jha
 
-**Technical Writer | API Documetation | Software Documentation | SaaS Onboarding | Tech Blogs**
+**Technical Writer | API Documentation | Software Documentation | SaaS Onboarding | Tech Blogs**
 
 Welcome ! This is my personal profile site hosted in Github Pages via Docusaurus.
 
-I am a software documentation writer, I sepecialize in helping developers with API Docs,  Writing onboarding guides for New and Old Software.
+I am a software documentation writer, I specialize in helping developers with API Docs,  Writing onboarding guides for New and Old Software.
 Explaining technologies from basics, writing Top of the Funnel to Bottom of the Funnel Tech Blogs.
 
 ---
