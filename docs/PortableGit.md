@@ -1,6 +1,6 @@
 ## Introduction to Portable Git (Thumbdrive edition)
 
-You can use Git-- the version control system as a **portable** software on Windows , the portable git can acts same as normal git but without needing administrator privileges for installation, moreover you can carry it around on a USB flash drive with you, and use it with different computers.
+You can use Git-- the version control system as a **portable** software on Windows , the portable git acts the same as normal git but without needing administrator privileges for installation, moreover you can carry it around on a USB flash drive with you, and use it with different computers.
 
 This article explains what Portable Git is and why it’s useful, and walks through downloading, extracting, and using it. You’ll learn how to launch Git from a thumb drive, verify it’s working, and even adjust your system `PATH` so your PC recognizes it. In the end you will be shown some methods so that you don't have to manually set its PATH each time you use your thumbdrive. (We assume a 64-bit x64 Windows PC – if you have an ARM64 Windows device, use the ARM64 Portable Git version.).  
 
@@ -63,8 +63,8 @@ Portable Git is most useful when:
 
 - There is no Git and administrator installation is restricted
 - Users need isolated/temporary Git environments
-- You want Latest or your preffered Git version 
-- System modifications needs be avoided
+- You want Latest or your preferred Git version 
+- System modifications needs to be avoided
 - Git must be carried between multiple computers
 
 In other words, Portable Git is mainly about flexibility and portability rather than replacing a normal Git installation in all situations.
@@ -86,7 +86,7 @@ When prompted for a destination, the default location is `C:\Users\priyanshu\Dow
 ![Install Popup screenshot](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/77wye02v2qmkavan3tse.png)
 
 Enter your preferred location , click **Extract** or **Unzip**. The program will unpack Git’s files into your chosen folder.  
-For our purposes we will extract it into an E drive (NVME SSD) as a portablity example and proof to show you first.
+For our purposes we will extract it into an E drive (NVME SSD) as a portability example and proof to show you first.
 
 
 ![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/j0i3hmy74gghe710cm93.png)
